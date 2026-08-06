@@ -1,0 +1,319 @@
+{
+  "library": "Witch Strat",
+  "format": "opus-48k",
+  "fileCount": 52,
+  "files": [
+    {
+      "file": "ReleaseMute-1.opus",
+      "name": "ReleaseMute-1",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/ReleaseMute-1.opus",
+      "size": 7869
+    },
+    {
+      "file": "ReleaseMute.opus",
+      "name": "ReleaseMute",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/ReleaseMute.opus",
+      "size": 35111
+    },
+    {
+      "file": "all_mutes_amples--1.opus",
+      "name": "all_mutes_amples--1",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples--1.opus",
+      "size": 20478
+    },
+    {
+      "file": "all_mutes_amples--2.opus",
+      "name": "all_mutes_amples--2",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples--2.opus",
+      "size": 18756
+    },
+    {
+      "file": "all_mutes_amples--3.opus",
+      "name": "all_mutes_amples--3",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples--3.opus",
+      "size": 18623
+    },
+    {
+      "file": "all_mutes_amples--4.opus",
+      "name": "all_mutes_amples--4",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples--4.opus",
+      "size": 17253
+    },
+    {
+      "file": "all_mutes_amples--5.opus",
+      "name": "all_mutes_amples--5",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples--5.opus",
+      "size": 5480
+    },
+    {
+      "file": "all_mutes_amples--6.opus",
+      "name": "all_mutes_amples--6",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples--6.opus",
+      "size": 16767
+    },
+    {
+      "file": "all_mutes_amples--7.opus",
+      "name": "all_mutes_amples--7",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples--7.opus",
+      "size": 16761
+    },
+    {
+      "file": "all_mutes_amples--8.opus",
+      "name": "all_mutes_amples--8",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples--8.opus",
+      "size": 17184
+    },
+    {
+      "file": "all_mutes_amples--9.opus",
+      "name": "all_mutes_amples--9",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples--9.opus",
+      "size": 6168
+    },
+    {
+      "file": "all_mutes_amples-00.opus",
+      "name": "all_mutes_amples-00",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples-00.opus",
+      "size": 19582
+    },
+    {
+      "file": "all_mutes_amples-01.opus",
+      "name": "all_mutes_amples-01",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples-01.opus",
+      "size": 16210
+    },
+    {
+      "file": "all_mutes_amples-10.opus",
+      "name": "all_mutes_amples-10",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples-10.opus",
+      "size": 16319
+    },
+    {
+      "file": "all_mutes_amples-11.opus",
+      "name": "all_mutes_amples-11",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples-11.opus",
+      "size": 15854
+    },
+    {
+      "file": "all_mutes_amples-12.opus",
+      "name": "all_mutes_amples-12",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples-12.opus",
+      "size": 16253
+    },
+    {
+      "file": "all_mutes_amples-13.opus",
+      "name": "all_mutes_amples-13",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples-13.opus",
+      "size": 16843
+    },
+    {
+      "file": "all_mutes_amples-14.opus",
+      "name": "all_mutes_amples-14",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples-14.opus",
+      "size": 19031
+    },
+    {
+      "file": "all_mutes_amples-15.opus",
+      "name": "all_mutes_amples-15",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/all_mutes_amples-15.opus",
+      "size": 17427
+    },
+    {
+      "file": "witch_s_strat_SF-10.opus",
+      "name": "witch_s_strat_SF-10",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-10.opus",
+      "size": 29794
+    },
+    {
+      "file": "witch_s_strat_SF-11.opus",
+      "name": "witch_s_strat_SF-11",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-11.opus",
+      "size": 25585
+    },
+    {
+      "file": "witch_s_strat_SF-12.opus",
+      "name": "witch_s_strat_SF-12",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-12.opus",
+      "size": 25061
+    },
+    {
+      "file": "witch_s_strat_SF-13.opus",
+      "name": "witch_s_strat_SF-13",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-13.opus",
+      "size": 29334
+    },
+    {
+      "file": "witch_s_strat_SF-14.opus",
+      "name": "witch_s_strat_SF-14",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-14.opus",
+      "size": 27946
+    },
+    {
+      "file": "witch_s_strat_SF-15.opus",
+      "name": "witch_s_strat_SF-15",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-15.opus",
+      "size": 27306
+    },
+    {
+      "file": "witch_s_strat_SF-17.opus",
+      "name": "witch_s_strat_SF-17",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-17.opus",
+      "size": 42992
+    },
+    {
+      "file": "witch_s_strat_SF-18.opus",
+      "name": "witch_s_strat_SF-18",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-18.opus",
+      "size": 35489
+    },
+    {
+      "file": "witch_s_strat_SF-19.opus",
+      "name": "witch_s_strat_SF-19",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-19.opus",
+      "size": 22540
+    },
+    {
+      "file": "witch_s_strat_SF-20.opus",
+      "name": "witch_s_strat_SF-20",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-20.opus",
+      "size": 25790
+    },
+    {
+      "file": "witch_s_strat_SF-21.opus",
+      "name": "witch_s_strat_SF-21",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-21.opus",
+      "size": 37474
+    },
+    {
+      "file": "witch_s_strat_SF-22.opus",
+      "name": "witch_s_strat_SF-22",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-22.opus",
+      "size": 46993
+    },
+    {
+      "file": "witch_s_strat_SF-23.opus",
+      "name": "witch_s_strat_SF-23",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-23.opus",
+      "size": 35362
+    },
+    {
+      "file": "witch_s_strat_SF-24.opus",
+      "name": "witch_s_strat_SF-24",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-24.opus",
+      "size": 28728
+    },
+    {
+      "file": "witch_s_strat_SF-25.opus",
+      "name": "witch_s_strat_SF-25",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-25.opus",
+      "size": 27371
+    },
+    {
+      "file": "witch_s_strat_SF-26.opus",
+      "name": "witch_s_strat_SF-26",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-26.opus",
+      "size": 29330
+    },
+    {
+      "file": "witch_s_strat_SF-27.opus",
+      "name": "witch_s_strat_SF-27",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-27.opus",
+      "size": 22741
+    },
+    {
+      "file": "witch_s_strat_SF-29.opus",
+      "name": "witch_s_strat_SF-29",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-29.opus",
+      "size": 26362
+    },
+    {
+      "file": "witch_s_strat_SF-30.opus",
+      "name": "witch_s_strat_SF-30",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-30.opus",
+      "size": 21790
+    },
+    {
+      "file": "witch_s_strat_SF-31.opus",
+      "name": "witch_s_strat_SF-31",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-31.opus",
+      "size": 24274
+    },
+    {
+      "file": "witch_s_strat_SF-32.opus",
+      "name": "witch_s_strat_SF-32",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-32.opus",
+      "size": 16422
+    },
+    {
+      "file": "witch_s_strat_SF-33.opus",
+      "name": "witch_s_strat_SF-33",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-33.opus",
+      "size": 21270
+    },
+    {
+      "file": "witch_s_strat_SF-34.opus",
+      "name": "witch_s_strat_SF-34",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF-34.opus",
+      "size": 21400
+    },
+    {
+      "file": "witch_s_strat_SF_-1.opus",
+      "name": "witch_s_strat_SF_-1",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF_-1.opus",
+      "size": 39716
+    },
+    {
+      "file": "witch_s_strat_SF_-2.opus",
+      "name": "witch_s_strat_SF_-2",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF_-2.opus",
+      "size": 43516
+    },
+    {
+      "file": "witch_s_strat_SF_-3.opus",
+      "name": "witch_s_strat_SF_-3",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF_-3.opus",
+      "size": 38616
+    },
+    {
+      "file": "witch_s_strat_SF_-4.opus",
+      "name": "witch_s_strat_SF_-4",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF_-4.opus",
+      "size": 65136
+    },
+    {
+      "file": "witch_s_strat_SF_-5.opus",
+      "name": "witch_s_strat_SF_-5",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF_-5.opus",
+      "size": 55018
+    },
+    {
+      "file": "witch_s_strat_SF_-6.opus",
+      "name": "witch_s_strat_SF_-6",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF_-6.opus",
+      "size": 52193
+    },
+    {
+      "file": "witch_s_strat_SF_-7.opus",
+      "name": "witch_s_strat_SF_-7",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF_-7.opus",
+      "size": 28695
+    },
+    {
+      "file": "witch_s_strat_SF_-8.opus",
+      "name": "witch_s_strat_SF_-8",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF_-8.opus",
+      "size": 39354
+    },
+    {
+      "file": "witch_s_strat_SF_-9.opus",
+      "name": "witch_s_strat_SF_-9",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF_-9.opus",
+      "size": 33414
+    },
+    {
+      "file": "witch_s_strat_SF_sa.opus",
+      "name": "witch_s_strat_SF_sa",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-witchs/main/witch_s_strat_SF_sa.opus",
+      "size": 54430
+    }
+  ]
+}
